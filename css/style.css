@@ -1,0 +1,28 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700');
+
+/* Fontawesome */
+@import url('https://use.fontawesome.com/releases/v6.1.2/css/all.css');
+
+/* Utilities */
+.text-center {
+    text-align: center;
+    color:#7f59c6
+}
+
+a {
+    text-decoration: none;
+}
+body {
+  margin: 0;
+  text-align: center;
+  font-family: Open Sans;
+  color:white
+}
+
+h1, h2, h3, h4 {
+font-family: Poppins;
+ color:#7f59c6
+}
+
+/* Custom design below! */
